@@ -1,0 +1,138 @@
+/* General */
+body { font-family: Arial; margin:0; padding:0; background:#fdf6f0; transition:0.3s; }
+
+/* Login Page */
+.login-body { display:flex; justify-content:center; align-items:center; height:100vh; background: linear-gradient(135deg, #f6d365, #fda085);}
+.login-box { background:#fff; padding:30px 40px; border-radius:15px; box-shadow:0 10px 25px rgba(0,0,0,0.2); text-align:center; transition:0.3s;}
+.login-box input { width:80%; padding:10px; margin:10px 0; border-radius:10px; border:1px solid #ccc;}
+.login-box button { padding:10px 20px; margin-top:10px; background:#ff7e5f; border:none; border-radius:10px; color:#fff; cursor:pointer; transition:0.3s;}
+.login-box button:hover { background:#feb47b; transform: scale(1.05); }
+
+/* Header */
+header { display:flex; justify-content:space-between; align-items:center; padding:15px 30px; background:#ff7e5f; color:#fff; flex-wrap:wrap;}
+header h2 { margin:0; }
+.search-filter input { margin-right:5px; padding:5px; border-radius:5px; border:none;}
+.header-buttons button { margin-left:10px; padding:8px 12px; border-radius:10px; border:none; cursor:pointer; background:#fff; color:#ff7e5f; transition:0.3s;}
+.header-buttons button:hover { background:#ffd6c1; transform: scale(1.05); }
+
+/* Products Grid */
+.products { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:20px; padding:20px;}
+.card { background:#fff; padding:15px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1); text-align:center; transition: transform 0.3s, box-shadow 0.3s; }
+.card:hover { transform: translateY(-5px); box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+.card img { width:100%; border-radius:15px; transition: transform 0.3s;}
+.card img:hover { transform: scale(1.05);}
+.card h4 { margin:10px 0 5px 0; }
+.card input { width:50px; padding:5px; margin:5px 0;}
+.card button { margin:5px; padding:5px 10px; border:none; border-radius:5px; cursor:pointer; transition:0.3s;}
+.card button:hover { background:#ff7e5f; color:#fff; transform:scale(1.05); }
+
+/* Cart Panel */
+.cart-panel { position:fixed; top:80px; right:20px; width:250px; background:#fff; border-radius:15px; padding:15px; box-shadow:0 5px 20px rgba(0,0,0,0.2);}
+.cart-panel button { width:100%; padding:10px; margin-top:10px; border-radius:10px; border:none; background:#ff7e5f; color:#fff; cursor:pointer; transition:0.3s;}
+.cart-panel button:hover { background:#feb47b; }
+
+/* Payment Box */
+.payment-box { max-width:400px; margin:50px auto; padding:30px; background:#fff; border-radius:15px; box-shadow:0 10px 25px rgba(0,0,0,0.2); text-align:center; }
+.payment-box input { width:80%; margin:10px 0; padding:10px; border-radius:10px; border:1px solid #ccc;}
+.payment-box button { width:50%; padding:10px; border-radius:10px; border:none; background:#ff7e5f; color:#fff; cursor:pointer; transition:0.3s;}
+.payment-box button:hover { background:#feb47b; transform:scale(1.05); }
+
+/* Responsive */
+@media screen and (max-width:768px) {
+  .products { grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); }
+  header { flex-direction:column; align-items:flex-start;}
+  .header-buttons { margin-top:10px;}
+  .search-filter { margin-top:10px;}
+  .search-filter input { width:80px;}
+}
+/* ===== ORDERS PAGE ===== */
+.orders-container {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+}
+
+.order-card {
+  display: flex;
+  gap: 15px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.order-card img {
+  width: 110px;
+  border-radius: 12px;
+}
+
+.cancel-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.grand-total {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ===== PAYMENT PAGE ===== */
+.payment-body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.payment-card {
+  background: #fff;
+  padding: 30px;
+  width: 320px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  animation: float 2s infinite alternate;
+}
+
+.payment-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.payment-card .row {
+  display: flex;
+  gap: 10px;
+}
+
+.payment-card button {
+  background: #ff9900;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
+
+.fade-in {
+  animation: fade 0.6s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+

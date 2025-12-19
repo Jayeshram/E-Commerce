@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wishlist | Kids Toys Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuth(); displayWishlist()">
+
+<header>
+  <h2>❤️ Wishlist</h2>
+  <button onclick="location.href='index.html'">🏠 Home</button>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="products" id="wishlistItems"></div>
+
+<script src="script.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

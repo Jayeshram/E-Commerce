@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Orders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuth(); loadOrders()">
+
+<header class="page-header">
+  <h2>📦 My Orders</h2>
+  <div class="header-right">
+    <button onclick="location.href='index.html'">🏠 Home</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<div class="orders-container" id="ordersList"></div>
+
+<h3 class="grand-total">
+  Grand Total: ₹<span id="orderTotal">0</span>
+</h3>
+
+<script src="script.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
